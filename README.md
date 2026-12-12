@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nova Institute AI Agent
 
 This is a one-click Google Apps Script agent for the Nova Institute assignment. It reads `Campaign Data` and `CRM Leads` from a Google Sheet, applies the lead rules deterministically, sends campaign-level metrics to Gemini, and writes the results into the spreadsheet.
@@ -39,3 +40,6 @@ Keep the API key in Script Properties. Do not paste it into the source file, a s
 ## Limitations
 
 The script must be installed in the target Google Sheet and the owner must configure their own Gemini API key. I cannot install it into the linked Sheet or run its authenticated Gemini request from this workspace. Test a first run on a copy of the Sheet before relying on its outputs.
+=======
+# AI-Agent
+>>>>>>> 24009e80f1c0486932bcec0eeed23ae5f08d070b
